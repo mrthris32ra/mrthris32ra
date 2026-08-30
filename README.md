@@ -4,7 +4,7 @@ Welcome to my GitHub profile!
 <img width="1349" height="466" alt="image" src="https://github.com/user-attachments/assets/3de2c919-d53b-4138-b215-2a063c84a3e8" />
 
 ### About Me
-I'm a passionate game developer who likes to travel around the world, learning physics, creating experiments and play video games.
+I'm a passionate game developer who likes to travel around the world, learning physics, creating experiments and play video games. Especially, I'd like to make an experiment such as modifying operating systems using the virtual machine. I'm a Game Developer & a Content Creator.
 
 ### My Activity
 - 🔭 I’m currently building websites and sharing roblox experiences with a focus on performance.
