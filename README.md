@@ -1,16 +1,13 @@
-# Hey, What's up? 👋
-Welcome to my GitHub profile! 
-
 <img width="1349" height="466" alt="image" src="https://github.com/user-attachments/assets/3de2c919-d53b-4138-b215-2a063c84a3e8" />
 
-### About Me
+## About Me
 I'm a passionate game developer who likes to travel around the world, study math, creating experiments and play video games. Especially, I'd like to make an experiment such as modifying operating systems using the virtual machine. I'm a Game Developer & a Content Creator.
 
-### My Activity
+## My Activity
 - 🔭 I’m currently building websites and sharing roblox experiences with a focus on performance.
 - 💡 I mostly semi-active on GitHub, but I like to experience many things what I like.
 
-### Featured Projects
+## Featured Projects
 
 - [**PlezierGames**](https://github.com/mrthris32ra/plzr-games) — A game website, based on the dutch word "plezier" meaning fun.
 - [**Roblox Scripting**](https://github.com/mrthris32ra/roblox-scripts) — Scripts used to activate in certain roblox games.
