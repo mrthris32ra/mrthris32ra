@@ -1,19 +1,19 @@
 <img width="1349" height="466" alt="image" src="https://github.com/user-attachments/assets/3de2c919-d53b-4138-b215-2a063c84a3e8" />
 
-## About Me
-I'm a passionate game developer who likes to travel around the world, study math, creating experiments and play video games. Especially, I'd like to make an experiment such as modifying operating systems using the virtual machine. I'm a Game Developer & a Content Creator.
+## ✏️ About Me
+I'm a passionate game developer who likes to travel around the world, study math, creating experiments and play video games. Especially, I'd like to make an experiment such as modifying operating systems using the virtual machine. I'm a Game Developer & a Content Creator. ☺️
 
-## My Activity
+## 🧠 My Activity 
 - 🔭 I’m currently building websites and sharing roblox experiences with a focus on performance.
 - 💡 I mostly semi-active on GitHub, but I like to experience many things what I like.
 
-## My Projects
+## 📖 My Projects 
 
 - [**PlezierGames**](https://github.com/mrthris32ra/plzr-games) — A game website, based on the dutch word "plezier" meaning fun.
 - [**Roblox Scripting**](https://github.com/mrthris32ra/roblox-scripts) — Scripts used to activate in certain roblox games.
 - [**Endless Math Tower Defense**](https://github.com/mrthris32ra/endless-math-tower-defense) — A math-based tower defense game using Grok engine.
 
-### GitHub Stats
+### 📊 GitHub Stats
 ![Mr. Thristan Ezra's GitHub stats](https://github-readme-stats.vercel.app/api?username=mrthris32ra&show_icons=true&theme=radical)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=mrthris32ra&theme=radical)
