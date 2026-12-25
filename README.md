@@ -5,7 +5,7 @@ I'm a passionate game developer who likes to travel around the world, study math
 
 ## 📖 Notable Projects 
 
-- [**PlezierGames**](https://github.com/mrthris32ra/plzr-games) — A game website, based on the dutch word "plezier" meaning fun.
+- [**PlzrGames**](https://github.com/mrthris32ra/plzr-games) — A website of games and interactive pages made by Mr. Thristan Ezra
 - [**Roblox Scripting**](https://github.com/mrthris32ra/roblox-scripts) — Scripts used to activate in certain roblox games.
 - [**Endless Math Tower Defense**](https://github.com/mrthris32ra/endless-math-tower-defense) — A math-based tower defense game using Grok engine.
 
