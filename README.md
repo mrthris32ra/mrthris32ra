@@ -3,11 +3,7 @@
 ## ✏️ About Me
 I'm a passionate game developer who likes to travel around the world, study math, creating experiments and play video games. Especially, I'd like to make an experiment such as modifying operating systems using the virtual machine. I'm a Game Developer & a Content Creator. ☺️
 
-## 🧠 My Activity 
-- 🔭 I’m currently building websites and sharing roblox experiences with a focus on performance.
-- 💡 I mostly semi-active on GitHub, but I like to experience many things what I like.
-
-## 📖 My Projects 
+## 📖 Notable Projects 
 
 - [**PlezierGames**](https://github.com/mrthris32ra/plzr-games) — A game website, based on the dutch word "plezier" meaning fun.
 - [**Roblox Scripting**](https://github.com/mrthris32ra/roblox-scripts) — Scripts used to activate in certain roblox games.
